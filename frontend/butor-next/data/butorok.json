@@ -1,0 +1,20 @@
+[
+{
+"id": 1,
+"nev": "Íróasztal",
+"ar": 45000,
+"anyag": "Tölgyfa"
+},
+{
+"id": 2,
+"nev": "Szék",
+"ar": 15000,
+"anyag": "Fém + műbőr"
+},
+{
+"id": 3,
+"nev": "Könyvszekrény",
+"ar": 89000,
+"anyag": "Fenyőfa"
+}
+]
